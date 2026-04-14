@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: #0b0f1a;
+    color: white;
+}
+
+/* CONTENEDOR */
+#wrapper {
+    width: 80%;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    background-color: #001f4d;
+    padding: 20px;
+    text-align: center;
+}
+
+/* LOGO + TITULO */
+#brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#logo {
+    width: 60px;
+}
+
+h1 {
+    color: #00cfff;
+}
+
+/* NAV */
+nav {
+    background-color: #002b80;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    background-color: #003d99;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #0055cc;
+}
+
+/* MAIN */
+main {
+    background-color: #111827;
+    padding: 30px;
+}
+
+/* TITULO */
+.titulo {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #00cfff;
+}
+
+/* CONTENIDO */
+.contenido {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* IMAGEN */
+.imagen {
+    width: 40%;
+}
+
+.imagen img {
+    width: 100%;
+}
+
+/* TEXTO */
+.texto {
+    width: 60%;
+}
+
+.texto p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* LINK */
+main a {
+    display: block;
+    margin-top: 20px;
+    color: #00cfff;
+}
+
+/* FOOTER */
+footer {
+    background-color: #001f4d;
+    text-align: center;
+    padding: 10px;
+}
