@@ -112,3 +112,80 @@ footer {
     text-align: center;
     padding: 10px;
 }
+.boton-js {
+    margin-top: 15px;
+}
+
+.boton-js button {
+    background-color: #0055cc;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.boton-js button:hover {
+    background-color: #0077ff;
+}
+
+#mensaje {
+    margin-top: 10px;
+    color: #00cfff;
+    font-weight: bold;
+}
+/* VERSION MOVIL */
+@media screen and (max-width: 768px) {
+
+    #wrapper {
+        width: 100%;
+    }
+
+    #brand {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .texto {
+        width: 100%;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+}
+.video-link {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #001f4d;
+    border-radius: 10px;
+}
+
+.video-link h3 {
+    color: #00cfff;
+}
+
+.video-link video {
+    max-width: 100%;
+}

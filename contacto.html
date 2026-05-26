@@ -3,66 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <title>Contacto - Libertad Tech</title>
-    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="css/Style.css">
 </head>
 <body>
 
-<div id="wrapper">
+    <div id="wrapper">
 
-    <!-- HEADER -->
-    <header>
-        <div id="brand">
-            <img src="logo2.png" alt="Logo Libertad Tech" id="logo">
-            <h1>Libertad Tech</h1>
-        </div>
-    </header>
+        <!-- HEADER -->
+        <header>
+            <div id="brand">
+                <img src="img/logo2.png" alt="Logo Libertad Tech" id="logo">
+                <h1>Libertad Tech</h1>
+            </div>
+        </header>
 
-    <!-- NAV -->
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="about.html">Sobre Nosotros</a>
-        <a href="guias.html">Guías</a>
-        <a href="contacto.html">Contacto</a>
-    </nav>
+        <!-- NAV -->
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="about.html">Sobre Nosotros</a>
+            <a href="guias.html">Guías</a>
+            <a href="herramientas.html">Herramientas</a> 
+            <a href="contacto.html">Contacto</a>
+        </nav>
 
-    <!-- MAIN -->
-    <main>
+        <!-- MAIN -->
+        <main>
 
-        <h2 class="titulo">Contacto</h2>
+            <h2 class="titulo">Contacto</h2>
 
-        <div class="contenido">
+            <div class="contenido">
 
-            <!-- IMAGEN -->
-            <div class="imagen">
-                <img src="logo.png" alt="Contacto Libertad Tech">
+                <div class="imagen">
+                    <img src="img/logo.png" alt="Contacto Libertad Tech">
+                </div>
+
+                <div class="texto">
+                    <p>
+                        Si deseas comunicarte con Libertad Tech, puedes llenar el siguiente formulario
+                        o utilizar los medios de contacto disponibles.
+                    </p>
+
+                    <p><strong>Email:</strong> libertadtech@email.com</p>
+                    <p><strong>YouTube:</strong> Libertad Tech</p>
+
+                    <h3>Formulario de contacto</h3>
+
+                    <form>
+                        <label for="nombre">Nombre:</label><br>
+                        <input type="text" id="nombre"><br><br>
+
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email"><br><br>
+
+                        <label for="mensajeContacto">Mensaje:</label><br>
+                        <textarea id="mensajeContacto"></textarea><br><br>
+
+                        <button type="button" onclick="validarFormulario()">Enviar</button>
+                    </form>
+
+                    <p id="resultadoFormulario"></p>
+                </div>
+
             </div>
 
-            <!-- TEXTO -->
-            <div class="texto">
-                <p>
-                    Si deseas comunicarte con Libertad Tech, puedes hacerlo a través de los siguientes medios:
-                </p>
+        </main>
 
-                <p><strong>Email:</strong> libertadtech@email.com</p>
-                <p><strong>Instagram:</strong> @libertadtech</p>
-                <p><strong>YouTube:</strong> Libertad Tech</p>
+        <!-- FOOTER -->
+        <footer>
+            <p>Derechos Reservados © Libertad Tech</p>
+        </footer>
 
-                <p>
-                    Estamos disponibles para responder preguntas, compartir información y ayudarte
-                    a aprender más sobre tecnología.
-                </p>
-            </div>
+    </div>
 
-        </div>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>Derechos Reservados © Libertad Tech</p>
-    </footer>
-
-</div>
-
+<script src="script.js"></script>
 </body>
 </html>

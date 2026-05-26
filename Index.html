@@ -3,18 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <title>Libertad Tech</title>
-    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="css/Style.css">
 </head>
 <body>
-
-    
 
     <div id="wrapper">
 
         <!-- HEADER -->
         <header>
             <div id="brand">
-                <img src="logo2.png" alt="Logo Libertad Tech" id="logo">
+                <img src="img/logo2.png" alt="Logo Libertad Tech" id="logo">
                 <h1>Libertad Tech</h1>
             </div>
         </header>
@@ -24,6 +22,7 @@
             <a href="index.html">Inicio</a>
             <a href="about.html">Sobre Nosotros</a>
             <a href="guias.html">Guías</a>
+            <a href="herramientas.html">Herramientas</a>
             <a href="contacto.html">Contacto</a>
         </nav>
 
@@ -37,7 +36,7 @@
             <div class="contenido">
 
                 <div class="imagen">
-                    <img src="logo.png" alt="Logo Libertad Tech">
+                    <img src="img/logo.png" alt="Logo Libertad Tech">
                 </div>
 
                 <div class="texto">
@@ -59,7 +58,10 @@
 
             </div>
 
-           
+            <div class="boton-js">
+                <button onclick="mostrarMensaje()">Ver mensaje</button>
+                <p id="mensaje"></p>
+            </div>
 
         </main>
 
@@ -70,5 +72,6 @@
 
     </div>
 
+<script src="script.js"></script>
 </body>
 </html>
